@@ -58,16 +58,6 @@ fun LoginScreen() {
             .padding(16.dp),
         contentAlignment = Alignment.Center
     ) {
-        Card(
-            modifier = Modifier
-                .fillMaxWidth()
-                .widthIn(max = 440.dp),
-            shape = RoundedCornerShape(12.dp),
-            colors = CardDefaults.cardColors(
-                containerColor = Color(0xFF0D1424)
-            ),
-            border = BorderStroke(1.dp, Color(0xFF1E293B))
-        ) {
             Column(
                 modifier = Modifier
                     .fillMaxWidth()
@@ -101,10 +91,6 @@ fun LoginScreen() {
                         value = email,
                         onValueChange = { email = it },
                         placeholder = {
-                            Text(
-                                "you@example.com",
-                                color = Color(0xFF475569)
-                            )
                         },
                         singleLine = true,
                         shape = RoundedCornerShape(8.dp),
@@ -132,10 +118,6 @@ fun LoginScreen() {
                         value = password,
                         onValueChange = { password = it },
                         placeholder = {
-                            Text(
-                                "Enter your password",
-                                color = Color(0xFF475569)
-                            )
                         },
                         singleLine = true,
                         visualTransformation = if (passwordVisible) VisualTransformation.None else PasswordVisualTransformation(),
@@ -202,19 +184,12 @@ fun LoginScreen() {
                     )
                 ) {
                     Text(
-                        text = "Sign In →",
+                        text = "Sign In",
                         fontSize = 16.sp,
                         fontWeight = FontWeight.SemiBold,
                         color = Color(0xFF070C18)
                     )
                 }
-
-                // Divider
-                HorizontalDivider(
-                    modifier = Modifier.fillMaxWidth(),
-                    thickness = 1.dp,
-                    color = Color(0xFF1E293B)
-                )
 
                 // Footer
                 Box(
@@ -234,7 +209,7 @@ fun LoginScreen() {
                     )
                 }
             }
-        }
+
     }
 }
 
